@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: grocery-store
+data:
+  config.js: |
+    // Configuration will be handled by relative paths and Nginx proxy
+    // No manual overrides needed.
